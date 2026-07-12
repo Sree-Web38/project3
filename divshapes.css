@@ -1,0 +1,44 @@
+
+.box1{
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    margin-bottom: 10px;
+    box-shadow:10px 10px 30px burlywood ;
+}
+.box2{
+    background-color:cornflowerblue;
+    height: 200px;
+    width: 200px;
+    border-radius: 30px;
+}
+
+.box3{
+    background-color:darkorchid;
+    height: 200px;
+    width: 200px;
+    border-radius: 30px 10px 25px 5px;
+}
+
+.box4{
+    background-color:darkturquoise;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+
+.box5{
+    background-color:hotpink;
+    height:200px;
+    width: 200px;
+    transform:rotate(40deg)
+}
+
+
+
+.box6{
+    background-color:indigo;
+    height: 200px;
+    width: 200px;
+    transform:skew(35deg)
+}

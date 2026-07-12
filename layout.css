@@ -1,0 +1,25 @@
+ *{
+    margin: 0px;
+ }
+
+ .box1,.box2,.box3{
+    background-color: cyan;
+    height: 250px;
+    width: calc(33.33% - 60px);
+    float: left;
+    margin: 15px;
+    padding: 15px;
+ }
+.main{
+    background-color: darkcyan;
+}
+.main::after{
+    content:"";
+    clear: both;
+    display: table;
+}
+
+
+
+
+    
